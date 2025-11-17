@@ -1,5 +1,6 @@
-.env
 myenv
 
 # Python cache
 __pycache__/
+config.bat
+node_modules
